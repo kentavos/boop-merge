@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boop &amp; Merge — Cute Animal Physics Puzzle</title>
+  <meta name="description" content="Drop adorable animals into the jar, merge matching pairs up an 11-animal ladder to the Whale, and use Shake when the stack gets tight. Zero ads, zero tracking.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fdf8f0;
+      --card: #ffffff;
+      --text: #2c221b;
+      --muted: #6c5d50;
+      --line: #ebdccc;
+      --accent: #e06a4e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1512;
+        --card: #241e1a;
+        --text: #f7efe6;
+        --muted: #b8aa9d;
+        --line: #3c322b;
+        --accent: #f38c72;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    header, main, footer {
+      width: min(42rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+    header { padding: 2.5rem 0 1rem; }
+    .mark {
+      margin: 0 0 0.6rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 { margin: 0 0 0.4rem; font-size: 2rem; line-height: 1.15; }
+    .lede { margin: 0; color: var(--muted); }
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin: 1rem 0;
+    }
+    footer { padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="mark">Boop &amp; Merge</p>
+    <h1>Drop, boop, and merge cute animals.</h1>
+    <p class="lede">A cozy iOS physics puzzle game with 100% original storybook art, zero ads, and zero tracking.</p>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <h2>How to Play</h2>
+      <p>Slide to aim and release to drop cute animals into the jar. When two matching animals touch, they boop together and merge into the next larger animal up an 11-tier ladder—from Chick all the way up to Whale. Keep your stack below the top LIMIT line, and tap <strong>Shake</strong> when you need to scramble the jar and unlock new merges.</p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kent Jackson</p>
+  </footer>
+</body>
+</html>

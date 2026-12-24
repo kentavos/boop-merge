@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Boop &amp; Merge</title>
+  <meta name="description" content="Help, gameplay tips, and support for Boop &amp; Merge on iOS.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fdf8f0;
+      --card: #ffffff;
+      --text: #2c221b;
+      --muted: #6c5d50;
+      --line: #ebdccc;
+      --accent: #e06a4e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1512;
+        --card: #241e1a;
+        --text: #f7efe6;
+        --muted: #b8aa9d;
+        --line: #3c322b;
+        --accent: #f38c72;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    header, main, footer {
+      width: min(42rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+    header { padding: 2.5rem 0 1rem; }
+    .mark {
+      margin: 0 0 0.6rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 { margin: 0 0 0.4rem; font-size: 2rem; line-height: 1.15; }
+    .lede { margin: 0; color: var(--muted); }
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin: 1rem 0;
+    }
+    footer { padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="mark">Boop &amp; Merge</p>
+    <h1>Support</h1>
+    <p class="lede">Gameplay basics and how to get help with Boop &amp; Merge on iOS.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Gameplay Quick Guide</h2>
+      <ul>
+        <li><strong>Drop &amp; Merge:</strong> Drag across the jar to aim and lift your finger to drop. Matching animals merge into the next larger animal up the 11-animal ladder: Chick &rarr; Mouse &rarr; Hamster &rarr; Bunny &rarr; Kitten &rarr; Puppy &rarr; Fox &rarr; Red Panda &rarr; Koala &rarr; Panda &rarr; Whale.</li>
+        <li><strong>Double Whale Clear:</strong> Merging two Whales clears both Whales from the jar, awards a big bonus, and restores a Shake charge.</li>
+        <li><strong>Shake Button:</strong> You start each run with 3 Shakes. Tapping Shake scrambles the jar with a Popcorn &rarr; Tornado &rarr; Popcorn burst so wedged animals remix and unlock fresh merges. Discovering a new animal tier in a run grants an extra Shake charge.</li>
+        <li><strong>Danger Line:</strong> Keep settled animals below the dashed LIMIT line at the top of the jar.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Audio &amp; Haptics</h2>
+      <p>Use the top bar buttons to toggle sound effects, background music, and haptics at any time.</p>
+    </div>
+    <div class="card">
+      <h2>Need Help or Found a Bug?</h2>
+      <p>Report an issue or send feedback on our <a href="https://github.com/kentavos/boop-merge/issues">GitHub Support Issues page</a>, and include your iPhone model and iOS version.</p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kent Jackson</p>
+  </footer>
+</body>
+</html>

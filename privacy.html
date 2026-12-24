@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Boop &amp; Merge</title>
+  <meta name="description" content="Boop &amp; Merge collects no personal data, runs no ads, and uses no analytics or third-party tracking.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fdf8f0;
+      --card: #ffffff;
+      --text: #2c221b;
+      --muted: #6c5d50;
+      --line: #ebdccc;
+      --accent: #e06a4e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1512;
+        --card: #241e1a;
+        --text: #f7efe6;
+        --muted: #b8aa9d;
+        --line: #3c322b;
+        --accent: #f38c72;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    header, main, footer {
+      width: min(42rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+    header { padding: 2.5rem 0 1rem; }
+    .mark {
+      margin: 0 0 0.6rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 { margin: 0 0 0.4rem; font-size: 2rem; line-height: 1.15; }
+    .date { margin: 0; color: var(--muted); }
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin: 1rem 0;
+    }
+    footer { padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="mark">Boop &amp; Merge</p>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: December 23, 2026</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Short Version</h2>
+      <p><strong>Boop &amp; Merge does not collect, store, share, or sell any personal data.</strong> The app runs completely offline on your device.</p>
+    </div>
+    <div class="card">
+      <h2>Data Collection &amp; Tracking</h2>
+      <ul>
+        <li><strong>No personal information:</strong> No accounts, no sign-ins, and no identifiers are requested or collected.</li>
+        <li><strong>No analytics or ads:</strong> The app contains zero third-party analytics SDKs, advertising networks, or tracking libraries.</li>
+        <li><strong>No network requests:</strong> Boop &amp; Merge does not transmit data off your device.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>On-Device Storage</h2>
+      <p>Your local high score and audio/haptics preferences (sound, music, and haptics toggles) are saved solely on your device using Apple's standard local storage. Deleting the app removes this local data.</p>
+    </div>
+    <div class="card">
+      <h2>Children's Privacy</h2>
+      <p>Because Boop &amp; Merge collects no data of any kind, it does not knowingly collect personal information from children or any other users.</p>
+    </div>
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you have questions about this privacy policy, please open a support request on our <a href="https://github.com/kentavos/boop-merge/issues">Support page</a>.</p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kent Jackson</p>
+  </footer>
+</body>
+</html>
